@@ -8,8 +8,8 @@
   },
   "dependencies": {
     "fastify": "5.12.10",
-    "fastify-intlayer": "canary",
-    "intlayer": "canary"
+    "fastify-intlayer": "^10.0.0-canary.0",
+    "intlayer": "^10.0.0-canary.0"
   },
   "devDependencies": {
     "@types/node": "^26",
